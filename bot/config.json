@@ -1,0 +1,41 @@
+{
+  "name": "Toothless",
+  "version": "3.0.0",
+  "description": "Bot Discord avanzato con 50+ comandi e dashboard web",
+  "defaultLanguage": "it",
+  "categories": [
+    "Moderazione",
+    "Economia",
+    "Fun",
+    "Utility",
+    "Tickets",
+    "Giveaways",
+    "Livelli",
+    "Admin"
+  ],
+  "colors": {
+    "primary": "#5865F2",
+    "success": "#57F287",
+    "warning": "#FEE75C",
+    "error": "#ED4245",
+    "info": "#5865F2",
+    "economy": "#FFD700",
+    "fun": "#9B59B6",
+    "moderation": "#ED4245"
+  },
+  "economy": {
+    "currencyName": "Toothcoins",
+    "currencySymbol": "🪙",
+    "dailyAmount": 500,
+    "workCooldown": 3600000,
+    "crimeCooldown": 7200000,
+    "robCooldown": 14400000
+  },
+  "levels": {
+    "xpPerMessage": {
+      "min": 15,
+      "max": 25
+    },
+    "cooldown": 60000
+  }
+}

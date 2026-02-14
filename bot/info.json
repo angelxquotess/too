@@ -1,0 +1,29 @@
+{
+  "bot": {
+    "name": "Toothless",
+    "version": "3.0.0",
+    "author": "angelxquotess",
+    "description": "Bot Discord completo con 50+ comandi, economia, livelli, moderazione e dashboard"
+  },
+  "features": [
+    "Moderazione avanzata (ban, kick, warn, timeout, purge)",
+    "Sistema economia completo (daily, work, crime, rob, shop)",
+    "Sistema livelli con ruoli automatici",
+    "Comandi fun (8ball, rps, polls, trivia, meme)",
+    "Sistema ticket per supporto",
+    "Sistema giveaway",
+    "Dashboard web completa",
+    "Welcomer personalizzabile",
+    "Log moderazione",
+    "Statistiche server",
+    "Comandi custom",
+    "Ruoli automatici",
+    "Multi-lingua (IT/EN)"
+  ],
+  "commandCount": "50+",
+  "techStack": {
+    "bot": ["Node.js", "Discord.js v14", "Express"],
+    "dashboard": ["React", "React Router"],
+    "database": "JSON (file-based)"
+  }
+}
